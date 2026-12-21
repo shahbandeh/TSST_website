@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:17:58.180791+00:00",
+  "generated_at": "2026-12-21T17:58:06.596413+00:00",
   "source": "NASA ADS",
   "members": [
     {
@@ -136,7 +136,7 @@
           "title": "JWST observations of dust reservoirs in type IIP supernovae 2004et and 2017eaw",
           "year": "2023",
           "publication": "Monthly Notices of the Royal Astronomical Society",
-          "citation_count": 80,
+          "citation_count": 81,
           "url": "https://ui.adsabs.harvard.edu/abs/2023MNRAS.523.6048S/abstract"
         },
         {
@@ -167,7 +167,7 @@
           "title": "Swope Supernova Survey 2017a (SSS17a), the optical counterpart to a gravitational wave source",
           "year": "2017",
           "publication": "Science",
-          "citation_count": 1166,
+          "citation_count": 1167,
           "url": "https://ui.adsabs.harvard.edu/abs/2017Sci...358.1556C/abstract"
         },
         {
@@ -220,7 +220,7 @@
           "title": "JWST Observations of SN 2023ixf. I. Completing the Early Multiwavelength Picture with Plateau-phase Spectroscopy",
           "year": "2026",
           "publication": "The Astrophysical Journal",
-          "citation_count": 24,
+          "citation_count": 25,
           "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ...997..179D/abstract"
         }
       ]
@@ -357,7 +357,7 @@
           "title": "SN 2022joj: A Potential Double Detonation with a Thin Helium Shell",
           "year": "2024",
           "publication": "The Astrophysical Journal",
-          "citation_count": 22,
+          "citation_count": 21,
           "url": "https://ui.adsabs.harvard.edu/abs/2024ApJ...964..196P/abstract"
         },
         {
@@ -388,7 +388,7 @@
           "title": "Scaling relations for galaxy clusters in the Millennium-XXL simulation",
           "year": "2012",
           "publication": "Monthly Notices of the Royal Astronomical Society",
-          "citation_count": 538,
+          "citation_count": 539,
           "url": "https://ui.adsabs.harvard.edu/abs/2012MNRAS.426.2046A/abstract"
         },
         {
@@ -425,7 +425,7 @@
           "title": "A Systematic Analysis of the X-Ray Emission in Optically Selected Tidal Disruption Events: Observational Evidence for the Unification of the Optically and X-Ray-selected Populations",
           "year": "2024",
           "publication": "The Astrophysical Journal",
-          "citation_count": 145,
+          "citation_count": 146,
           "url": "https://ui.adsabs.harvard.edu/abs/2024ApJ...966..160G/abstract"
         },
         {
@@ -485,7 +485,7 @@
           "title": "Accretion into the central cavity of a circumbinary disc",
           "year": "2013",
           "publication": "Monthly Notices of the Royal Astronomical Society",
-          "citation_count": 305,
+          "citation_count": 306,
           "url": "https://ui.adsabs.harvard.edu/abs/2013MNRAS.436.2997D/abstract"
         },
         {
@@ -493,7 +493,7 @@
           "title": "Relativistic boost as the cause of periodicity in a massive black-hole binary candidate",
           "year": "2015",
           "publication": "Nature",
-          "citation_count": 206,
+          "citation_count": 205,
           "url": "https://ui.adsabs.harvard.edu/abs/2015Natur.525..351D/abstract"
         },
         {
@@ -501,7 +501,7 @@
           "title": "Orbital Evolution of Equal-mass Eccentric Binaries due to a Gas Disk: Eccentric Inspirals and Circular Outspirals",
           "year": "2021",
           "publication": "The Astrophysical Journal Letters",
-          "citation_count": 156,
+          "citation_count": 155,
           "url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...914L..21D/abstract"
         }
       ]
